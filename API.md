@@ -1,0 +1,44 @@
+<table>
+	<tr>
+		<th>Описание</th>
+		<th>Тип запроса, URL</th>
+		<th>Тело запроса</th>
+		<th>Тело ответа</th>
+	</tr>
+	<tr>
+		<td>Авторизация</td>
+		<td>POST, /auth.signin</td>
+		<td>email, password</td>
+		<td>status</td>
+	</tr>
+	<tr>
+		<td>Регистрация</td>
+		<td>POST, /auth.signup</td>
+		<td>email, password</td>
+		<td>status</td>
+	</tr>
+	<tr>
+		<td>Входящие</td>
+		<td>GET, /mail.inbox</td>
+		<td>page</td>
+		<td>letters</td>
+	</tr>
+	<tr>
+		<td>Отправленные</td>
+		<td>GET, /mail.sent</td>
+		<td>page</td>
+		<td>letters</td>
+	</tr>
+	<tr>
+		<td>Удалённые</td>
+		<td>GET, /mail.trash</td>
+		<td>page</td>
+		<td>letters</td>
+	</tr>
+	<tr>
+		<td>Отправить письмо</td>
+		<td>POST, /mail.send</td>
+		<td>letter</td>
+		<td>status</td>
+	</tr>
+</table>
