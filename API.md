@@ -20,8 +20,8 @@
         <tr>
 		<td>Запрос профиля</td>
 		<td>GET, /profile</td>
-		<td>JSON{User}</td>
-		<td>status</td>
+		<td></td>
+		<td>status, JSON{User}</td>
 	</tr>
 	<tr>
 		<td>Входящие</td>
