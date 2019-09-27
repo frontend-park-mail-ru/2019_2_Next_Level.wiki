@@ -14,7 +14,7 @@
 	<tr>
 		<td>Регистрация</td>
 		<td>POST, /auth.signup</td>
-		<td>email, password</td>
+		<td>name, email, password</td>
 		<td>status</td>
 	</tr>
 	<tr>
