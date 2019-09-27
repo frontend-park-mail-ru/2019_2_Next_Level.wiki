@@ -17,6 +17,12 @@
 		<td>name, email, password</td>
 		<td>status</td>
 	</tr>
+        <tr>
+		<td>Запрос профиля</td>
+		<td>GET, /profile</td>
+		<td></td>
+		<td>status</td>
+	</tr>
 	<tr>
 		<td>Входящие</td>
 		<td>GET, /mail.inbox</td>
