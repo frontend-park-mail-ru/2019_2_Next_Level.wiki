@@ -26,8 +26,14 @@
         <tr>
 		<td>Изменение профиля</td>
 		<td>POST, /settings/profile</td>
-		<td>JSON{User}</td>
+		<td>JSON{User}, image</td>
 		<td>status</td>
+	</tr>
+        <tr>
+		<td>Получение статики</td>
+		<td>GET, /{filename}</td>
+		<td></td>
+		<td>file</td>
 	</tr>
 	<tr>
 		<td>Входящие</td>
