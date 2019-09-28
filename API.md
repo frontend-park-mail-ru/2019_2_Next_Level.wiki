@@ -19,9 +19,15 @@
 	</tr>
         <tr>
 		<td>Запрос профиля</td>
-		<td>GET, /profile</td>
+		<td>GET, /settings/profile</td>
 		<td></td>
 		<td>status, JSON{User}</td>
+	</tr>
+        <tr>
+		<td>Изменение профиля</td>
+		<td>POST, /settings/profile</td>
+		<td>JSON{User}</td>
+		<td>status</td>
 	</tr>
 	<tr>
 		<td>Входящие</td>
