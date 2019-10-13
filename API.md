@@ -1,13 +1,14 @@
-### Успешный запрос
+### Успешный запрос 
 ```js
-{"response": "ok", ...}
+{"response": {"status": "ok", ...}}
 ```
 
 ### Неуспешный запрос
 ```js
-{"response": "error", "error_code": code, "error_msg": msg}
+{"response": {"status": "error", "error": {"error_code": code, "error_msg": msg}}}
 ```
 
+### API
 <table>
 	<tr>
 		<th>Описание</th>
