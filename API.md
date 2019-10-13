@@ -1,3 +1,13 @@
+### Успешный запрос
+```js
+{"response": "ok", ...}
+```
+
+### Неуспешный запрос
+```js
+{"response": "error", "error_code": code, "error_msg": msg}
+```
+
 <table>
 	<tr>
 		<th>Описание</th>
