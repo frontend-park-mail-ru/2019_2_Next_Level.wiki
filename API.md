@@ -10,7 +10,7 @@
   - [editUserInfo](#editUserInfo)
   - [editPassword](#editPassword)
 - [messages](#messages)
-  - [Структура письма](#Структура-письма)
+  - [Структура письма](#Message-struct)
   - [get](#get)
   - [send](#send)
 
@@ -196,7 +196,8 @@
 4, 11, 18, 20.
 
 ## messages
-### Структура письма
+### Message struct
+Структура письма
 ```js
 {
 	"to": "string",       // Кому
