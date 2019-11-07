@@ -127,8 +127,19 @@
 </table>
 
 #### Результат
-После успешного выполнения возвращает `{"status": "ok", firstName, secondName, nickName, avatar, bitrhDate, sex}`.
+После успешного выполнения возвращает `{"status": "ok", userInfo}`.
 
+```js
+userInfo = {
+	login: const string,
+	firstName: string,
+	secondName: string,
+	nickName: string,
+	avatar: string /* url */,
+	birthDate: string /* dd.mm.yyyy */,
+	sex: string /* '(fe)?male' */,
+}
+```
 #### Коды возможных ошибок.
 4
 
@@ -142,28 +153,8 @@
 		<td>Идентификатор сессии, кука</td>
 	</tr>
 	<tr>
-		<th>firstName</th>
-		<td>Имя, строка</td>
-	</tr>
-	<tr>
-		<th>secondName</th>
-		<td>Фамилия, строка</td>
-	</tr>
-	<tr>
-		<th>nickName</th>
-		<td>Никнэйм, строка</td>
-	</tr>
-	<tr>
-		<th>avatar</th>
-		<td>Аватар, изображение</td>
-	</tr>
-	<tr>
-		<th>birthDate</th>
-		<td>Дата рождения, строка в формате <code>mm.dd.yyyy</code></td>
-	</tr>
-	<tr>
-		<th>sex</th>
-		<td>Пол, строка в формате <code>(fe)?male</code></td>
+		<th>userInfo</th>
+		<td>Информация о пользователе, объект</td>
 	</tr>
 </table>
 
@@ -316,7 +307,7 @@
 		<td>Идентификатор сессии, кука</td>
 	</tr>
 	<tr>
-		<th>messages_ids</th>
+		<th>messages</th>
 		<td>IDs писем, массив чисел</td>
 	</tr>
 </table>
@@ -337,7 +328,7 @@
 		<td>Идентификатор сессии, кука</td>
 	</tr>
 	<tr>
-		<th>messages_ids</th>
+		<th>messages</th>
 		<td>IDs писем, массив чисел</td>
 	</tr>
 </table>
@@ -358,7 +349,7 @@
 		<td>Идентификатор сессии, кука</td>
 	</tr>
 	<tr>
-		<th>messages_ids</th>
+		<th>messages</th>
 		<td>IDs писем, массив чисел</td>
 	</tr>
 </table>
