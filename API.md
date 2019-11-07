@@ -10,7 +10,7 @@
   - [editUserInfo](#editUserInfo)
   - [editPassword](#editPassword)
 - [messages](#messages)
-  - [Структура письма](#Message-struct)
+  - [Структура письма](#Message-struct) <!-- #Структура-письма не работает фор ноу ризон -->
   - [get](#get)
   - [send](#send)
 
@@ -196,6 +196,7 @@
 4, 11, 18, 20.
 
 ## messages
+<!-- #Структура-письма не работает фор ноу ризон -->
 ### Message struct
 Структура письма
 ```js
