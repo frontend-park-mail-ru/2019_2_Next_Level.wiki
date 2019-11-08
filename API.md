@@ -266,6 +266,10 @@ userInfo = {
 		<th>page</th>
 		<td>Страница, число</td>
 	</tr>
+	<tr>
+		<th>folder</th>
+		<td>Папка, <code>inbox</code> или <code>sent</code></td>
+	</tr>
 </table>
 
 #### Результат
