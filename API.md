@@ -11,7 +11,7 @@
   - [editPassword](#editPassword)
 - [messages](#messages)
   - [getUnreadCount](#getUnreadCount)
-  - [get](#get)
+  - [get](#get-1)
   - [getByPage](#getByPage)
   - [send](#send)
   - [read](#read)
