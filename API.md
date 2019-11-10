@@ -205,6 +205,7 @@ userInfo = {
 ```js
 {
 	id: number,		// Идентификатор письма
+	folder: string,		// 'inbox' или 'sent'
 	from: {			// От
 		name: string,
 		email: string,
@@ -223,6 +224,10 @@ userInfo = {
 	<tr>
 		<th>session_id</th>
 		<td>Идентификатор сессии, кука</td>
+	</tr>
+	<tr>
+		<th>folder</th>
+		<td>Папка, <code>inbox</code> или <code>sent</code></td>
 	</tr>
 </table>
 
@@ -261,6 +266,10 @@ userInfo = {
 	<tr>
 		<th>session_id</th>
 		<td>Идентификатор сессии, кука</td>
+	</tr>
+	<tr>
+		<th>perPage</th>
+		<td>Максимальное количество писем на странице, число</td>
 	</tr>
 	<tr>
 		<th>page</th>
