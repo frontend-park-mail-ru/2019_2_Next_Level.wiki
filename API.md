@@ -213,6 +213,7 @@ userInfo = {
         },
 	subject: string,	// Тема
 	content: string,	// Содержимое
+	date: string		// dd.mm.yyyy hh:mm:ss
 	replies: [...ids]	// Цепочка пересланных сообщений [TODO]
 }
 ```
