@@ -206,6 +206,7 @@ userInfo = {
 {
 	id: number,		// Идентификатор письма
 	folder: string,		// 'inbox' или 'sent'
+	read: boolead		// true если прочитано
 	from: {			// От
 		name: string,
 		email: string,
