@@ -215,11 +215,11 @@ userInfo = {
 		...{
 			name: string,
 			email: string,
-		}
-	]
+		},
+	],
 	subject: string,	// Тема
 	content: string,	// Содержимое
-	date: string		// dd.mm.yyyy hh:mm:ss
+	date: string,		// dd.mm.yyyy hh:mm:ss
 	replies: [...ids]	// Цепочка пересланных сообщений [TODO]
 }
 ```
