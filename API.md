@@ -210,7 +210,13 @@ userInfo = {
 	from: {			// От
 		name: string,
 		email: string,
-        },
+	},
+	to: [			// Кому
+		...{
+			name: string,
+			email: string,
+		}
+	]
 	subject: string,	// Тема
 	content: string,	// Содержимое
 	date: string		// dd.mm.yyyy hh:mm:ss
