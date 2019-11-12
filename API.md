@@ -206,21 +206,16 @@ userInfo = {
 {
 	id: number,		// Идентификатор письма
 	folder: string,		// 'inbox' или 'sent'
-	read: boolead		// true если прочитано
+	read: boolean,		// true если прочитано
 	from: {			// От
 		name: string,
 		email: string,
 	},
-	to: [			// Кому
-		...{
-			name: string,
-			email: string,
-		},
-	],
+	to: [...emails],	// Кому
 	subject: string,	// Тема
 	content: string,	// Содержимое
 	date: string,		// dd.mm.yyyy hh:mm:ss
-	replies: [...ids]	// Цепочка пересланных сообщений [TODO]
+	replies: [...ids],	// Цепочка пересланных сообщений [TODO]
 }
 ```
 
