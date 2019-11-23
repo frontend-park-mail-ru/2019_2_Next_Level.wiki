@@ -41,7 +41,7 @@
 </table>
 
 #### Результат
-`{"status":"ok", "chat":{"chatId":"id", "supporterName":"name"}}`
+`{"status":"ok", "chatId":"id", "supporterName":"name"}`
 
 ### getChat
 **/chat/{id}/** _**[GET]**_
