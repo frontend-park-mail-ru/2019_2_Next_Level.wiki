@@ -17,9 +17,72 @@
   - [read](#read)
   - [unread](#unread)
   - [remove](#remove)
+- [support](#support)
+  - [start](#startChat)
+  - [getChat](#getChat)
+  - [close](#closeChat)
+  - [sendMessage](#sendMessage)
+  - [getMessage](#getMessage)
+  - [getChatList](#getChatList)
 
 ## Коды ошибок
 В ходе выполнения могут произойти общие ошибки. Их описание находится на [отдельной странице](Коды-ошибок).
+
+## support
+Для всех запросов посылается cookie для идентификации пользователя
+### startChat
+**/create/** _**[POST]**_
+#### Параметры
+<table>
+	<tr>
+		<th>Theme</th>
+		<td>Тема обращения</td>
+	</tr>
+</table>
+
+#### Результат
+`{"status":"ok", "chatId":"id", "supporterName":"name"}`
+
+### getChat
+**/chat/{id}/** _**[GET]**_
+#### Результат
+`{"status":"ok", "messages": [ {"id":string, "sent":string, "wasRead":bool, "body":string}, ...]`
+
+### getChatList
+**/chat/** _**[GET]**_
+#### Результат
+`{"status":"ok", "chats": [ {"id":string, "theme":string, "isopen":bool, "startDate":string}, ...]`
+
+### closeChat
+**/chat/{id}/close** _**[POST]**_
+#### Параметры
+<table>
+        <tr>
+	</tr>
+</table>
+
+#### Результат
+`{"status":"ok"}`
+
+### sendMessage
+**/chat/{id}/send** _**[POST]**_
+#### Параметры
+<table>
+	<tr>
+		<th>Body</th>
+		<td>Сообщение</td>
+	</tr>
+</table>
+
+#### Результат
+`{"status":"ok"}`
+
+### getMessage
+**/chat/{id}/message/{message_id}/** _**[GET]**_
+#### Результат
+`{"status":"ok", "message":{"id":string, "sent":Time, "wasRead":bool, "body":string}}`
+
+
 
 ## auth
 ### isAuthorized
