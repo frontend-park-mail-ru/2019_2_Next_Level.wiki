@@ -46,7 +46,7 @@
 ### getChat
 **/chat/{id}/** _**[GET]**_
 #### Результат
-`{"status":"ok", "chat": {"id":string, "theme":string, "isopen":bool, "startDate":string, "messages": [ {"id":string, "sent":string, "wasRead":bool, "body":string}, ...]`
+`{"status":"ok", "chat": {"id":string, "theme":string, "isopen":bool, "startDate":string, "messages": [ {"id":string, "sent":string, "wasRead":bool, "userNick":string, "body":string}, ...]`
 
 ### getChatList
 **/chat/** _**[GET]**_
