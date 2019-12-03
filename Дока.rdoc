@@ -5,7 +5,7 @@ modules
     string.js - обрезка строк, капитализируем первую букву
     router.js - класс роутера
         * register(path, callback) - добавляет колбек на путь в map
-        * start() - добавляет слушателей на click в пределах root-элемента, на pop-state window
+        * start() - добавляет слушателей на click в пределах root-элемента, на pop-state window ставит роутинг текущего пути
         * go(delta) - перейти в истории на delta шагов
         * routeNew - перейти на новую страницу. Добавляет в историю и вызывает routeCurrent
         * routeCurrent - вызывает route для последней записи в истории
